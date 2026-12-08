@@ -1,0 +1,19 @@
+# square [2*2=4,3*3=9,10*10=100]
+ n=int(input("n"))
+ print(n*n)
+
+#cube[2 cube which is 8 2*2*2=8][3*3*3=27][4*4*4=64]
+ n=int(input("n"))
+ print(n*n*n)
+
+# perfect square[1*1=1][2*2=4][3*3=9]
+  n=int(input("n"))
+  for i in range(1,n+1):
+    print(i*i)
+
+
+
+
+
+
+

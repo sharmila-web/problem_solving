@@ -26,7 +26,14 @@
 # print(lcm(8,6))    
 
 
-
+a=int(input("a"))
+b=int(input("b"))
+i=1
+while True:
+    if i%a==0 and i%b==0:
+        print(i)
+        break
+    i=i+1    
 
 
 

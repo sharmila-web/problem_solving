@@ -1,16 +1,24 @@
-name=["arun","priya","rahul","sneha"]
-salary=[25000,45000,30000,50000]
-a=salary[0]
-b=name[0]
-for i in range(0,len(salary),1):
-     if salary[i]>a:
-        a=salary[i]
-        b=name[i]
+# name=["arun","priya","rahul","sneha"]
+# salary=[25000,45000,30000,50000]
+# a=salary[0]
+# b=name[0]
+# for i in range(0,len(salary),1):
+#      if salary[i]>a:
+#         a=salary[i]
+#         b=name[i]
         
-print(a)
-print(b)
+# print(a)
+# print(b)
    
-
+def find_top_celebrity(names,followers):
+    b=names[0]
+    a=followers[0]
+    
+    for i in range(0,len(followers)):
+        if followers[i]>a:
+            a=followers[i]
+            b=names[i]
+    print(b)            
 
 
 

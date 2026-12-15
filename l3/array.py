@@ -17,31 +17,11 @@
 # for i in range((len(arr)-1),0-1,-1):
 #     print(arr[i])
 
-n=["sharmi","arun","bala","chitra"]
-s=[80000,23000,20000,12000]
-max_s=s[0]
-min_s=s[0]
+     
 
-max_n=n[0]
-max_n=n[0]
 
-total=0
-count=0
-index=0
 
-for i in s:
-    if s >= max_s:
-       max_s=s
-       max_n=n[index]
-    if s<max_s:
-        max_s=s
-        max_n=n[index]
-    total=total+s
-    count=count+1
-    index=index+1
-average=total/count
-print("max salary",max_s)   
-print("max salary name",max_n)
-print("min sal ",min_s)
-print("min sal name".min_n)
-print("avg salary",average)        
+
+
+
+

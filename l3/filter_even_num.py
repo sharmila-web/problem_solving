@@ -16,5 +16,7 @@ def filter(list):
             print(list[i])
     if count==0:
         print("no even numbers")
-a = [3,8,12,7,15,20]
-filter(a)        
+    print(count)    
+
+list = [3,8,12,7,15,20]
+filter(list)        

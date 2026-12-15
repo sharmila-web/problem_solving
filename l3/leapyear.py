@@ -4,6 +4,7 @@ for i in range(1,len(arr)):
     print(arr[i])
   else:
     print("Invalid")
+
     
 
 

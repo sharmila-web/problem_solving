@@ -14,7 +14,7 @@ def sum_digits(n):
         a = n%10
         sum = sum + a
         n= n//10
-    return sum    
+    return sum   
 print(sum_digits(int(input())))  
 
 # n = int(input())
